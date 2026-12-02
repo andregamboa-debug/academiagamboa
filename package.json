@@ -1,0 +1,16 @@
+{
+  "name": "academiagamboa",
+  "version": "1.0.0",
+  "description": "Website Academia Triunfadores con formulario de contactos",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mysql2": "^3.11.5"
+  }
+}
