@@ -1,348 +1,131 @@
-<!DOCTYPE html>
-<html lang="es">
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portafolio personal de Andre Airton Gamboa Vilcatoma, estudiante de Diseño y Desarrollo de Software en TECSUP.">
-    <meta name="author" content="Andre Airton Gamboa Vilcatoma">
-    <title>Andre Gamboa | Portafolio</title>
+  <title>Academia Triufadores</title>
+  <!-- Required meta tags -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <!-- Fuente y estilos -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <link rel="stylesheet" href="css/style.css">
+  <!-- Bootstrap CSS v5.3.8 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
 </head>
+
 <body>
-
-    <!-- ===================== MENÚ ===================== -->
-    <header class="header" id="header">
-        <nav class="nav contenedor">
-            <a href="#inicio" class="logo">Andre<span>.</span>Gamboa</a>
-
-            <ul class="nav-menu" id="nav-menu">
-                <li><a href="#inicio" class="nav-link activo">Inicio</a></li>
-                <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
-                <li><a href="#galeria" class="nav-link">Galería</a></li>
-                <li><a href="#testimonios" class="nav-link">Testimonios</a></li>
-                <li><a href="#contactos" class="nav-link">Contactos</a></li>
+  <nav class="navbar navbar-expand-lg bg-dark navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#"><img src="img/logo.png" alt="" width="80px"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+        aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse d-lg-flex justify-content-end" id="navbarNavDropdown">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="nosotros.html">Nosotros</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="galeria.html">Galeria</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Servicios
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="blog.html">Blog</a></li>
+              <li><a class="dropdown-item" href="login.html">Login</a></li>
+              <li><a class="dropdown-item" href="contactos.html">Contactos</a></li>
             </ul>
-
-            <button class="btn-menu" id="btn-menu" aria-label="Abrir menú">
-                <i class="fa-solid fa-bars"></i>
-            </button>
-        </nav>
-    </header>
-
-    <main>
-        <!-- ===================== 1. INICIO ===================== -->
-        <section class="inicio" id="inicio">
-            <div class="contenedor inicio-grid">
-                <div class="inicio-texto revelar">
-                    <p class="saludo">👋 Hola, soy</p>
-                    <h1>Andre Airton<br><span class="degradado">Gamboa Vilcatoma</span></h1>
-                    <h2 class="rol"><span id="escribiendo"></span><span class="cursor">|</span></h2>
-                    <p class="inicio-desc">
-                        Estudiante de <strong>Diseño y Desarrollo de Software</strong> en TECSUP.
-                        Creo páginas web modernas, rápidas y adaptadas a cualquier dispositivo.
-                    </p>
-                    <div class="inicio-botones">
-                        <a href="#galeria" class="btn btn-principal"><i class="fa-solid fa-briefcase"></i> Ver mis proyectos</a>
-                        <a href="#contactos" class="btn btn-borde"><i class="fa-solid fa-paper-plane"></i> Contáctame</a>
-                    </div>
-                    <div class="redes">
-                        <a href="https://github.com/andregamboa-debug" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-                        <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-                        <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                        <a href="https://www.twitch.tv/" target="_blank" rel="noopener" aria-label="Twitch"><i class="fa-brands fa-twitch"></i></a>
-                    </div>
-                </div>
-
-                <div class="inicio-foto revelar">
-                    <!-- Para usar tu foto: guárdala como img/foto.jpg y cambia el div.avatar por:
-                         <img src="img/foto.jpg" alt="Andre Gamboa" class="avatar-img"> -->
-                    <div class="avatar">
-                        <span>AG</span>
-                    </div>
-                    <div class="chip chip-1"><i class="fa-brands fa-html5"></i> HTML5</div>
-                    <div class="chip chip-2"><i class="fa-brands fa-css3-alt"></i> CSS3</div>
-                    <div class="chip chip-3"><i class="fa-brands fa-js"></i> JavaScript</div>
-                </div>
-            </div>
-            <a href="#nosotros" class="bajar" aria-label="Bajar"><i class="fa-solid fa-chevron-down"></i></a>
-        </section>
-
-        <!-- ===================== 2. NOSOTROS ===================== -->
-        <section class="seccion" id="nosotros">
-            <div class="contenedor">
-                <div class="titulo-seccion revelar">
-                    <span class="subtitulo">Conóceme</span>
-                    <h2>Sobre <span class="degradado">mí</span></h2>
-                </div>
-
-                <div class="nosotros-grid">
-                    <div class="nosotros-texto revelar">
-                        <p>
-                            Soy <strong>Andre Airton Gamboa Vilcatoma</strong>, estudiante de la carrera de
-                            <strong>Diseño y Desarrollo de Software en TECSUP</strong>, en Perú. Me apasiona
-                            transformar ideas en páginas web atractivas y funcionales.
-                        </p>
-                        <p>
-                            Además de estudiar, soy emprendedor: dirijo <strong>Namazuya Street Food Nikkei</strong>,
-                            un restaurante de comida fusión peruano-japonesa por delivery, donde aplico lo que aprendo
-                            en tecnología para hacer crecer mi negocio.
-                        </p>
-
-                        <div class="datos">
-                            <div class="dato"><i class="fa-solid fa-graduation-cap"></i><div><span>Estudios</span><strong>TECSUP</strong></div></div>
-                            <div class="dato"><i class="fa-solid fa-location-dot"></i><div><span>Ubicación</span><strong>Perú</strong></div></div>
-                            <div class="dato"><i class="fa-solid fa-code"></i><div><span>Enfoque</span><strong>Desarrollo Web</strong></div></div>
-                            <div class="dato"><i class="fa-solid fa-store"></i><div><span>Emprendimiento</span><strong>Namazuya</strong></div></div>
-                        </div>
-
-                        <div class="contadores">
-                            <div class="contador"><strong data-meta="4">0</strong><span>Proyectos web</span></div>
-                            <div class="contador"><strong data-meta="9">0</strong><span>Tecnologías</span></div>
-                            <div class="contador"><strong data-meta="100">0</strong><span>% Responsive</span></div>
-                        </div>
-                    </div>
-
-                    <div class="habilidades revelar">
-                        <h3><i class="fa-solid fa-laptop-code"></i> Mis habilidades</h3>
-                        <div class="habilidad"><div class="hab-info"><span>HTML5</span><span>90%</span></div><div class="barra"><div class="relleno" data-valor="90"></div></div></div>
-                        <div class="habilidad"><div class="hab-info"><span>CSS3</span><span>85%</span></div><div class="barra"><div class="relleno" data-valor="85"></div></div></div>
-                        <div class="habilidad"><div class="hab-info"><span>JavaScript</span><span>75%</span></div><div class="barra"><div class="relleno" data-valor="75"></div></div></div>
-                        <div class="habilidad"><div class="hab-info"><span>Bootstrap y jQuery</span><span>80%</span></div><div class="barra"><div class="relleno" data-valor="80"></div></div></div>
-                        <div class="habilidad"><div class="hab-info"><span>PHP y MySQL</span><span>65%</span></div><div class="barra"><div class="relleno" data-valor="65"></div></div></div>
-                        <div class="habilidad"><div class="hab-info"><span>Java (POO) y SQL</span><span>70%</span></div><div class="barra"><div class="relleno" data-valor="70"></div></div></div>
-
-                        <div class="tecnologias">
-                            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Bootstrap</span><span>jQuery</span>
-                            <span>PHP</span><span>MySQL</span><span>Node.js</span><span>Git</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ===================== 3. GALERÍA ===================== -->
-        <section class="seccion seccion-oscura" id="galeria">
-            <div class="contenedor">
-                <div class="titulo-seccion revelar">
-                    <span class="subtitulo">Portafolio</span>
-                    <h2>Galería de <span class="degradado">proyectos</span></h2>
-                    <p>Algunas de las páginas web que he desarrollado en el curso. Haz clic en una imagen para verla en grande.</p>
-                </div>
-
-                <div class="filtros revelar">
-                    <button class="filtro activo" data-filtro="todos">Todos</button>
-                    <button class="filtro" data-filtro="bootstrap">Bootstrap + jQuery</button>
-                    <button class="filtro" data-filtro="javascript">HTML + CSS + JS</button>
-                </div>
-
-                <div class="galeria-grid">
-                    <article class="proyecto revelar" data-categoria="bootstrap">
-                        <div class="proyecto-img">
-                            <img src="img/proyectos/academia-inicio.jpg" alt="Academia Triunfadores - Inicio" loading="lazy">
-                            <div class="proyecto-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
-                        </div>
-                        <div class="proyecto-info">
-                            <h3>Academia Triunfadores</h3>
-                            <p>Web con carrusel, galería con visor, formulario de contactos y login con PHP y MySQL.</p>
-                            <div class="etiquetas"><span>Bootstrap 5</span><span>jQuery</span><span>PHP</span><span>MySQL</span></div>
-                            <div class="proyecto-links">
-                                <a href="https://academiatriunfadores-andre.infinityfree.io" target="_blank" rel="noopener"><i class="fa-solid fa-globe"></i> Ver web</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="proyecto revelar" data-categoria="bootstrap">
-                        <div class="proyecto-img">
-                            <img src="img/proyectos/academia-nosotros.jpg" alt="Academia Triunfadores - Nosotros" loading="lazy">
-                            <div class="proyecto-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
-                        </div>
-                        <div class="proyecto-info">
-                            <h3>Academia — Nosotros</h3>
-                            <p>Animaciones con ScrollReveal, acordeón de preguntas frecuentes y redes sociales.</p>
-                            <div class="etiquetas"><span>ScrollReveal</span><span>Bootstrap Icons</span></div>
-                        </div>
-                    </article>
-
-                    <article class="proyecto revelar" data-categoria="bootstrap">
-                        <div class="proyecto-img">
-                            <img src="img/proyectos/academia-galeria.jpg" alt="Academia Triunfadores - Galería" loading="lazy">
-                            <div class="proyecto-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
-                        </div>
-                        <div class="proyecto-info">
-                            <h3>Academia — Galería</h3>
-                            <p>Galería con Flexbox y media queries, y visor de imágenes hecho con jQuery.</p>
-                            <div class="etiquetas"><span>Flexbox</span><span>Media Queries</span><span>jQuery</span></div>
-                        </div>
-                    </article>
-
-                    <article class="proyecto revelar" data-categoria="javascript">
-                        <div class="proyecto-img">
-                            <img src="img/proyectos/spa-inicio.jpg" alt="Spa CAOH - Inicio" loading="lazy">
-                            <div class="proyecto-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
-                        </div>
-                        <div class="proyecto-info">
-                            <h3>Spa CAOH</h3>
-                            <p>Landing page con menú hamburguesa, galería con botones y formulario conectado a MySQL con Node.js.</p>
-                            <div class="etiquetas"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Node.js</span></div>
-                            <div class="proyecto-links">
-                                <a href="https://andregamboa-debug.github.io/spagamboa/" target="_blank" rel="noopener"><i class="fa-solid fa-globe"></i> Ver web</a>
-                                <a href="https://github.com/andregamboa-debug/spagamboa" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Código</a>
-                            </div>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- ===================== 4. TESTIMONIOS ===================== -->
-        <section class="seccion" id="testimonios">
-            <div class="contenedor">
-                <div class="titulo-seccion revelar">
-                    <span class="subtitulo">Lo que dicen de mí</span>
-                    <h2>Testimonios de <span class="degradado">compañeros y docentes</span></h2>
-                </div>
-
-                <div class="slider revelar">
-                    <div class="slider-pista" id="slider-pista">
-                        <div class="testimonio">
-                            <i class="fa-solid fa-quote-left comillas"></i>
-                            <p>"Andre es un alumno responsable y organizado. En los trabajos de investigación sabe plantear bien sus encuestas y entrevistas, y presenta resultados claros que ayudan a tomar decisiones."</p>
-                            <div class="autor">
-                                <div class="autor-avatar">MH</div>
-                                <div><strong>Miluska Horna Elera</strong><span>Docente de Investigación de Mercados — TECSUP</span></div>
-                            </div>
-                        </div>
-                        <div class="testimonio">
-                            <i class="fa-solid fa-quote-left comillas"></i>
-                            <p>"Trabajar con Andre es muy fácil: siempre cumple con su parte a tiempo y, cuando alguien del grupo se traba, se toma el tiempo de explicarle. Sus páginas web siempre quedan muy bien."</p>
-                            <div class="autor">
-                                <div class="autor-avatar">NR</div>
-                                <div><strong>Nataly Rivera</strong><span>Compañera de clase — TECSUP</span></div>
-                            </div>
-                        </div>
-                        <div class="testimonio">
-                            <i class="fa-solid fa-quote-left comillas"></i>
-                            <p>"Andre redacta con orden y argumenta sus ideas con buenas fuentes. En las exposiciones se expresa con seguridad y respeta la estructura del texto que trabajamos en clase."</p>
-                            <div class="autor">
-                                <div class="autor-avatar">CP</div>
-                                <div><strong>Docente de Comprensión y Producción de Textos</strong><span>Docente — TECSUP</span></div>
-                            </div>
-                        </div>
-                        <div class="testimonio">
-                            <i class="fa-solid fa-quote-left comillas"></i>
-                            <p>"Hemos hecho varios laboratorios juntos y Andre siempre aporta ideas y resuelve rápido los problemas de código y de base de datos. Es un compañero en el que se puede confiar."</p>
-                            <div class="autor">
-                                <div class="autor-avatar">JR</div>
-                                <div><strong>Joaquin Ruiz</strong><span>Compañero de clase — TECSUP</span></div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="slider-controles">
-                        <button class="slider-btn" id="anterior" aria-label="Anterior"><i class="fa-solid fa-chevron-left"></i></button>
-                        <div class="puntos" id="puntos"></div>
-                        <button class="slider-btn" id="siguiente" aria-label="Siguiente"><i class="fa-solid fa-chevron-right"></i></button>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ===================== 5. CONTACTOS ===================== -->
-        <section class="seccion seccion-oscura" id="contactos">
-            <div class="contenedor">
-                <div class="titulo-seccion revelar">
-                    <span class="subtitulo">Hablemos</span>
-                    <h2>Contác<span class="degradado">tame</span></h2>
-                    <p>¿Tienes un proyecto o una idea? Escríbeme y te responderé lo antes posible.</p>
-                </div>
-
-                <div class="contacto-grid">
-                    <div class="contacto-info revelar">
-                        <div class="info-item">
-                            <i class="fa-solid fa-envelope"></i>
-                            <div><span>Correo</span><strong>Escríbeme con el formulario</strong></div>
-                        </div>
-                        <div class="info-item">
-                            <i class="fa-solid fa-graduation-cap"></i>
-                            <div><span>Institución</span><strong>TECSUP — Diseño y Desarrollo de Software</strong></div>
-                        </div>
-                        <div class="info-item">
-                            <i class="fa-solid fa-location-dot"></i>
-                            <div><span>Ubicación</span><strong>Perú</strong></div>
-                        </div>
-                        <div class="info-item">
-                            <i class="fa-brands fa-github"></i>
-                            <div><span>GitHub</span><strong><a href="https://github.com/andregamboa-debug" target="_blank" rel="noopener">andregamboa-debug</a></strong></div>
-                        </div>
-                    </div>
-
-                    <form class="formulario revelar" id="formulario" action="enviar.php" method="post" novalidate>
-                        <div class="fila">
-                            <div class="campo">
-                                <label for="nombres">Apellidos y Nombres</label>
-                                <input type="text" id="nombres" name="nombres" placeholder="Ingresa tus nombres" maxlength="80" required>
-                                <small class="error"></small>
-                            </div>
-                            <div class="campo">
-                                <label for="celular">Celular</label>
-                                <input type="tel" id="celular" name="celular" placeholder="9 dígitos" maxlength="9" required>
-                                <small class="error"></small>
-                            </div>
-                        </div>
-                        <div class="campo">
-                            <label for="correo">Correo electrónico</label>
-                            <input type="email" id="correo" name="correo" placeholder="tucorreo@ejemplo.com" maxlength="100" required>
-                            <small class="error"></small>
-                        </div>
-                        <div class="campo">
-                            <label for="mensaje">Mensaje</label>
-                            <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje" maxlength="1000" required></textarea>
-                            <small class="error"></small>
-                        </div>
-                        <!-- Campo oculto anti-spam: las personas no lo ven, los robots sí lo llenan -->
-                        <input type="text" name="web" class="oculto" tabindex="-1" autocomplete="off">
-                        <button type="submit" class="btn btn-principal btn-enviar" id="btn-enviar">
-                            <i class="fa-solid fa-paper-plane"></i> Enviar mensaje
-                        </button>
-                        <p class="respuesta" id="respuesta"></p>
-                    </form>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- ===================== FOOTER ===================== -->
-    <footer class="footer">
-        <div class="contenedor footer-contenido">
-            <a href="#inicio" class="logo">Andre<span>.</span>Gamboa</a>
-            <ul class="footer-links">
-                <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#nosotros">Nosotros</a></li>
-                <li><a href="#galeria">Galería</a></li>
-                <li><a href="#testimonios">Testimonios</a></li>
-                <li><a href="#contactos">Contactos</a></li>
-            </ul>
-            <p>Todos los derechos reservados &copy; <span id="anio">2026</span> — Andre Airton Gamboa Vilcatoma</p>
-        </div>
-    </footer>
-
-    <!-- Botón subir -->
-    <a href="#inicio" class="subir" id="subir" aria-label="Subir"><i class="fa-solid fa-arrow-up"></i></a>
-
-    <!-- Visor de imágenes (lightbox) -->
-    <div class="visor" id="visor">
-        <button class="visor-cerrar" id="visor-cerrar" aria-label="Cerrar">&times;</button>
-        <button class="visor-nav visor-ant" id="visor-ant" aria-label="Anterior"><i class="fa-solid fa-chevron-left"></i></button>
-        <img src="" alt="" id="visor-img">
-        <button class="visor-nav visor-sig" id="visor-sig" aria-label="Siguiente"><i class="fa-solid fa-chevron-right"></i></button>
-        <p class="visor-titulo" id="visor-titulo"></p>
+          </li>
+        </ul>
+      </div>
     </div>
+  </nav>
+  <!--Carrusel de bootstrap-->
+  <div id="carouselExampleCaptions" class="carousel slide">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+        aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+        aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+        aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="img/banner1.png" class="d-block w-100" alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>First slide label</h5>
+          <p>Some representative placeholder content for the first slide.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="img/banner2.png" class="d-block w-100" alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Second slide label</h5>
+          <p>Some representative placeholder content for the second slide.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="img/banner3.png" class="d-block w-100" alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Third slide label</h5>
+          <p>Some representative placeholder content for the third slide.</p>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
 
-    <script src="js/script.js"></script>
+  <header class="my-5">
+    <div class="container">
+      <h2 class="text-center">Nuestra Empresa</h2>
+      <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Corrupti eligendi incidunt reiciendis debitis similique dolorem perferendis modi, vitae libero deserunt facilis ipsum quis sequi, impedit est officiis totam animi voluptate.
+      Tenetur dolore asperiores voluptates repudiandae adipisci, porro ad, deserunt voluptas ratione optio mollitia unde, iste iure ut laboriosam. Unde dolore quibusdam similique officiis sit! Voluptatem nemo blanditiis quos eius repellat.</p>
+      <img src="img/img00.png" alt="" width="400px" class="d-block m-auto" style="max-width:100%;">
+    </div>
+  </header>
+  <main>
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-6 align-self-center">
+          <h2>Aprende con Nosotros</h2>
+          <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Accusantium, velit. Earum nihil minus repudiandae excepturi, officia, quas aperiam nostrum tempora inventore corporis, officiis fuga optio adipisci beatae aut temporibus commodi!</p>
+        </div>
+        <div class="col-lg-6">
+          <img src="img/img01.png" alt="" class="w-100">
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="bg-dark text-white py-3 mt-5">
+    <div class="container text-center" >
+      <p>Todos los Derechos Reservados &copy; a Andre Airton Gamboa Vilcatoma</p>
+    </div>
+  </footer>
+  <!-- Bootstrap JavaScript Bundle (includes Popper) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+    <script
+  src="https://code.jquery.com/jquery-3.7.1.js"
+  integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
+  crossorigin="anonymous"></script>
+  <script>
+    $("body,html").hide().fadeIn(3000);
+  </script>
 </body>
+
 </html>
